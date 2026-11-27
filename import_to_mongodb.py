@@ -1,7 +1,7 @@
 from datasets import load_dataset
 from pymongo import MongoClient
 
-uri = "mongodb+srv://asimon2_db_user:EfHVdjfRcE54pybM@cluster0.bkehau0.mongodb.net/"
+uri = "CONNECTION STRING"
 
 client = MongoClient(uri)
 
